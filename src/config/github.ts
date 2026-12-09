@@ -8,7 +8,7 @@ import type { GitHubConfig } from '../types/portfolio';
  */
 export const DEFAULT_GITHUB_CONFIG: GitHubConfig = {
   owner: 'designer-estiak',
-  repo: 'Portfolio',
+  repo: 'designer-estiak.github.io',
   branch: 'main',
   dataPath: 'public/data/portfolio.json',
   uploadsDir: 'public/uploads',
